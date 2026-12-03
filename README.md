@@ -6,7 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-dlosada.dev-0A66C2?style=for-the-badge)](https://dlosada.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-danilosada-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://es.linkedin.com/in/danilosada)
-[![Email](https://img.shields.io/badge/Email-losada.dani@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:losada.dani@gmail.com)
+[![Email](https://img.shields.io/badge/Email-hola@dlosada.dev-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:hola@dlosada.dev)
 
 ## 🚀 Proyectos
 
@@ -37,4 +37,4 @@ También: Spring Data JPA, Absis Framework, JSP, HTML, CSS, JavaScript, SVN, Web
 
 ## 📫 Contacto
 
-Si buscas un perfil backend con base sólida en banca y ganas de seguir creciendo, escríbeme: **losada.dani@gmail.com**
+Si buscas un perfil backend con base sólida en banca y ganas de seguir creciendo, escríbeme: **hola@dlosada.dev**
